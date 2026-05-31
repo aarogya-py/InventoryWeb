@@ -1,0 +1,1 @@
+export type PageType = "notes_doc" | "brands" | "affilates" | "home";
